@@ -1,4 +1,10 @@
-# Open-Source Wood Shingle Preservation Guide (Draniță & Hand-Split Shakes)
+Open-Source Preservation Tip (CC0 Public Domain) / Sfat Open-Source pentru Conservare (Domeniul Public):
+Beautiful craftsmanship! To help hand-split draniță last over a century, try a 2-stage pre-soak before nailing:
+1. Soak bare shingles in water-based nano-copper (stops rot/fungi) and let dry completely.
+2. Dip in hydrophobic nanosilica (seals all 6 sides and hidden overlaps against rain while letting the wood breathe), cure, and install with stainless steel or copper nails.
+Meșteșug extraordinar! Pentru ca dranița despicată manual să reziste peste un secol, încercați o tratare în 2 etape înainte de montaj:
+1. Scufundați dranița brută în nano-cupru pe bază de apă (protejează împotriva putregaiului și ciupercilor) și lăsați-o să se usuce complet.
+2. Scufundați-o în nano-silice hidrofobă (sigilează toate cele 6 fețe și suprapunerile ascunse împotriva apei, lăsând lemnul să respire), lăsați la uscat și montați cu cuie din inox sau cupru.# Open-Source Wood Shingle Preservation Guide (Draniță & Hand-Split Shakes)
 ## Ghid Open-Source pentru Conservarea Draniței și a Șindrilei Despicate Manual
 
 ---
